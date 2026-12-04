@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "label": "security",
-  "message": "58 alerts",
+  "message": "64 alerts",
   "color": "red",
   "cacheSeconds": 3600
 }
